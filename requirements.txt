@@ -1,0 +1,25 @@
+# 팩맨 Deep Convolutional Q-Learning 필수 패키지
+# Python 3.8+ 권장
+
+# 딥러닝 프레임워크
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 강화학습 환경
+gymnasium>=0.29.0
+gymnasium[atari]>=0.29.0
+
+# 수치 계산
+numpy>=1.21.0
+
+# 이미지 처리
+Pillow>=9.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# 데이터 시각화 (선택사항)
+matplotlib>=3.5.0
+
+# Jupyter 노트북 지원 (선택사항)
+# ipython>=8.0.0
+# notebook>=6.4.0
